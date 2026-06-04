@@ -1,0 +1,26 @@
+OpenAI
+
+返回：
+{
+  "id": "chatcmpl-xxxxx",
+  "object": "chat.completion",
+  "created": 1234567890,
+  "model": "deepseek-v4-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "这里是模型的回复内容"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 123,
+    "completion_tokens": 456,
+    "total_tokens": 579
+  }
+}
+
+Anthropic
